@@ -8,7 +8,7 @@ Full options reference for llama-cli, llama-completion and llama-server. Explain
 
 **Disclaimer**: This is not a manual or a detailed guide to all the features and workflows of **llama.cpp**. It provides a brief overview of the main commands and parameters of this tool: how they work, what they are used for, their possible values, and usage examples. This reference makes no claim to absolute completeness or the most accurate interpretation; it is provided "as is" and is intended only to help beginners and experienced users. The reference was prepared with the help of AI, a study of the original documentation, and a review of the source code. It is recommended for anyone working with local LLMs in **llama.cpp** (including **llama-cli**, **llama-completion**, and **llama-server**).
 
-Last validation date: **19.12.2026**.
+Last validation date: **20.12.2026**.
 
 Last used version of **llama.cpp**:
 
